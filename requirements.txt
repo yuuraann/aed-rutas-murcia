@@ -1,0 +1,7 @@
+osmnx>=2.0
+pandas
+numpy
+matplotlib
+folium
+networkx
+reportlab

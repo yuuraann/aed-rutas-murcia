@@ -1,0 +1,5 @@
+pares: 20
+comparaciones: 80
+componentes_comparadas: 2
+discrepancias: 0
+max_diferencia: 2.183e-11

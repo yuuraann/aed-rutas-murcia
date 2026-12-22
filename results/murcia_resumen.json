@@ -1,0 +1,129 @@
+{
+  "ciudad": "murcia",
+  "meta": {
+    "lugar": "Murcia, Spain",
+    "sintetico": "no",
+    "fecha_descarga_utc": "2026-12-21T16:08:57.103975+00:00",
+    "osmnx": "1.9.4",
+    "vertices": "18964",
+    "arcos": "43470",
+    "sha256": "097c69ae134032c88852c1f2943d3ea7590ba50c1c6533eceae710a1d2ae6474"
+  },
+  "info": {
+    "vertices": 18964.0,
+    "arcos": 43470.0,
+    "grado_medio_salida": 2.2922,
+    "grado_maximo_salida": 5.0,
+    "pct_arcos_con_inverso": 78.0975,
+    "componentes_fuertes": 70.0,
+    "mayor_componente": 18849.0,
+    "pct_mayor_componente": 99.3936,
+    "componentes_de_un_vertice": 63.0,
+    "longitud_media_arco_m": 119.1233,
+    "velocidad_media_kmh": 36.9744
+  },
+  "exp1": {
+    "pares": 1000,
+    "pct_distintas": 89.4,
+    "pen_tiempo_media": 14.585240702346908,
+    "pen_tiempo_mediana": 10.20386005142103,
+    "pen_tiempo_p90": 34.25266963698016,
+    "pen_tiempo_max": 79.2191631669,
+    "pen_dist_media": 10.58189338825773,
+    "pen_dist_mediana": 6.709864647027382,
+    "pen_dist_p90": 27.356899184734484,
+    "pen_dist_max": 83.0545425829251,
+    "pen_tiempo_media_distintas": 16.314586915376854,
+    "pen_dist_media_distintas": 11.836569785523189,
+    "tiempo_medio_T_min": 15.138948333333333,
+    "longitud_media_T_km": 14.92503392,
+    "saltos_medios_T": 92.364,
+    "saltos_medios_D": 114.652
+  },
+  "exp2": {
+    "filas": [
+      {
+        "vertices": 1000,
+        "arcos": 2001,
+        "consultas": 200,
+        "extraidos_heap": 484.955,
+        "empujes_heap": 540.77,
+        "extraidos_lineal": 484.955,
+        "pasos_lineal": 484955.0,
+        "ms_heap": 0.0366,
+        "ms_lineal": 0.3092,
+        "discrepancias": 0
+      },
+      {
+        "vertices": 2000,
+        "arcos": 4141,
+        "consultas": 200,
+        "extraidos_heap": 969.255,
+        "empujes_heap": 1076.9,
+        "extraidos_lineal": 969.255,
+        "pasos_lineal": 1938510.0,
+        "ms_heap": 0.0824,
+        "ms_lineal": 1.1982,
+        "discrepancias": 0
+      },
+      {
+        "vertices": 5000,
+        "arcos": 10462,
+        "consultas": 160,
+        "extraidos_heap": 2354.6125,
+        "empujes_heap": 2598.5437,
+        "extraidos_lineal": 2354.6125,
+        "pasos_lineal": 11773062.5,
+        "ms_heap": 0.2451,
+        "ms_lineal": 7.117,
+        "discrepancias": 0
+      },
+      {
+        "vertices": 10000,
+        "arcos": 21576,
+        "consultas": 40,
+        "extraidos_heap": 4504.05,
+        "empujes_heap": 4955.55,
+        "extraidos_lineal": 4504.05,
+        "pasos_lineal": 45040500.0,
+        "ms_heap": 0.5931,
+        "ms_lineal": 27.3308,
+        "discrepancias": 0
+      },
+      {
+        "vertices": 18964,
+        "arcos": 43470,
+        "consultas": 11,
+        "extraidos_heap": 8151.1818,
+        "empujes_heap": 8989.4545,
+        "extraidos_lineal": 8151.1818,
+        "pasos_lineal": 154579012.0,
+        "ms_heap": 1.3451,
+        "ms_lineal": 96.6142,
+        "discrepancias": 0
+      }
+    ],
+    "exponente_heap": 1.2241163913912954,
+    "exponente_lineal": 1.95003383063432,
+    "aceleracion_ultima": 71.8267786781652,
+    "aceleracion_primera": 8.448087431693988,
+    "discrepancias_total": 0,
+    "consultas_total": 611
+  },
+  "tiene_ruta": true,
+  "ruta": {
+    "origen": 11134.0,
+    "destino": 10364.0,
+    "tiempo_T": 868.8,
+    "longitud_T": 16773.39,
+    "tiempo_D": 1538.8,
+    "longitud_D": 15754.28
+  },
+  "verificación": {
+    "pares": 20.0,
+    "comparaciones": 80.0,
+    "componentes_comparadas": 2.0,
+    "discrepancias": 0.0,
+    "max_diferencia": 2.183e-11
+  }
+}

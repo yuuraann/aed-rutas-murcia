@@ -1,0 +1,12 @@
+clave,valor
+vertices,18964
+arcos,43470
+grado_medio_salida,2.2922
+grado_maximo_salida,5
+pct_arcos_con_inverso,78.0975
+componentes_fuertes,70
+mayor_componente,18849
+pct_mayor_componente,99.3936
+componentes_de_un_vertice,63
+longitud_media_arco_m,119.1233
+velocidad_media_kmh,36.9744
