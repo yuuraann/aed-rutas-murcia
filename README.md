@@ -13,7 +13,7 @@ El núcleo está en **C++17** (`src/`); la descarga de datos, las gráficas y la
 
 ## Requisitos
 
-* Linux (pensado para Fedora), `g++` con C++17, `make`, Python ≥ 3.10 y conexión a Internet (solo para descargar el mapa).
+* Linux (pensado para Fedora), `g++` con C++17, `make`, Python ≥ 3 y conexión a Internet (solo para descargar el mapa).
 * En Fedora: `sudo dnf install gcc-c++ make python3 git`.
 * Si `pip install osmnx` falla compilando dependencias: `sudo dnf install gcc python3-devel geos-devel proj-devel gdal-devel`.
 
@@ -77,7 +77,7 @@ calcula la ruta entre dos coordenadas y escribe sus puntos en un CSV.
 
 ## Reproducir los resultados entregados
 
-El zip incluye `data/murcia.graph` (y su ficha `data/murcia.meta` con fecha y SHA-256). Para repetir los experimentos
+El repositorio incluye `data/murcia.graph` (y su ficha `data/murcia.meta` con fecha y SHA-256). Para repetir los experimentos
 **con esos mismos datos** (sin volver a descargar el mapa):
 
 ```bash
